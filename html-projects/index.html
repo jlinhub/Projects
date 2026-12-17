@@ -1,4 +1,3 @@
-
 <!DOCTYPE html>
 <html lang="en">
 <head>
@@ -20,6 +19,19 @@
             margin-bottom: 25px;
         }
 
+        .ai-note {
+            max-width: 1300px;
+            box-sizing: border-box;
+            margin: 0 auto 20px auto;
+            padding: 12px 16px;
+            background-color: #EEF4FC;
+            border: 1px solid #477CCB;
+            border-radius: 6px;
+            font-size: 14px;
+            line-height: 1.5;
+            text-align: center;
+        }
+
         .container {
             max-width: 1300px;
             margin: auto;
@@ -37,88 +49,3 @@
         .preview {
             width: 100%;
             height: 600px;
-            background-color: #FFFFFF;
-            border-radius: 10px;
-            overflow: hidden;
-        }
-
-        .preview iframe {
-            width: 100%;
-            height: 100%;
-            border: none;
-            background-color: #FFFFFF;
-            display: block;
-        }
-
-        .project a {
-            display: block;
-            margin-top: 12px;
-            color: #477CCB;
-            text-decoration: none;
-        }
-
-        .project a:hover {
-            text-decoration: underline;
-        }
-
-        /* Stack projects on smaller screens */
-        @media (max-width: 750px) {
-            .container {
-                grid-template-columns: 1fr;
-            }
-        }
-    </style>
-</head>
-
-<body>
-
-    <h1>Interactive HTML Projects</h1>
-
-    <p><a href="../">Back to Homepage</a></p>
-
-    <div class="container">
-
-        <!-- NPV Analyzer -->
-        <div class="project">
-
-            <div class="preview">
-                <iframe
-                    src="npvanalyzer/index.html"
-                    title="NPV Analyzer Preview">
-                </iframe>
-            </div>
-
-            <a href="npvanalyzer/index.html" target="_blank">
-                Open NPV Analyzer
-            </a>
-
-            <a href="npvanalyzer/prompt.md" target="_blank">
-                View Prompt
-            </a>
-
-        </div>
-
-        <!-- Inventory Costing -->
-        <div class="project">
-
-            <div class="preview">
-                <iframe
-                    src="inventory-costing/index.html"
-                    title="Inventory Costing Preview">
-                </iframe>
-            </div>
-
-            <a href="inventory-costing/index.html" target="_blank">
-                Open Inventory Costing
-            </a>
-
-            <a href="inventory-costing/prompt.md" target="_blank">
-                View Prompt
-            </a>
-
-        </div>
-
-    </div>
-
-</body>
-</html>
